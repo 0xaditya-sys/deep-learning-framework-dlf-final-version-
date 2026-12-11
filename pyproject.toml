@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "littlegrad-classroom"
-version = "0.1.0"
-description = "A small CPU neural network framework in Python and C"
+version = "0.2.0"
+description = "A CPU deep learning framework for image and sequence models"
 requires-python = ">=3.10"
 dependencies = ["numpy>=2,<3"]
 
