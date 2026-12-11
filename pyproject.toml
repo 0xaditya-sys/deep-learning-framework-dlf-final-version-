@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68", "numpy>=2,<3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "littlegrad-classroom"
+version = "0.1.0"
+description = "A small CPU neural network framework in Python and C"
+requires-python = ">=3.10"
+dependencies = ["numpy>=2,<3"]
+
+[project.optional-dependencies]
+train = ["scikit-learn>=1.5,<2"]
